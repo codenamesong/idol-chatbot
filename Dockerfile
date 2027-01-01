@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.13.14-python3.12-bookworm-slim
+FROM ghcr.io/astral-sh/uv:python3.12-bookworm-slim
 
 WORKDIR /app
 LABEL org.opencontainers.image.source="https://github.com/codenamesong/idol-chatbot"
